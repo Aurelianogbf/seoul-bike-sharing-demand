@@ -5,7 +5,7 @@ Projeto que desenvolvi na Capacitação Ciência de Dados (Asimov Jr) – Estat�
 No notebook `SeoulBike_Semana3.ipynb` fiz a análise completa do dataset de aluguel de bicicletas de Seul:
 importei e conheci os dados, fiz a EDA, apliquei técnicas de amostragem, calculei as medidas estatísticas, estudei probabilidade e distribuições,
 fiz a inferência (intervalos de confiança, teste t, Qui-Quadrado e ANOVA), construí os modelos de regressão linear e logística,
-trabalhei com séries temporais (ARIMA e Holt-Winters) e escrevi as conclusões.
+trabalhei com séries temporais (Holt-Winters) e escrevi as conclusões.
 
 ## Como executei
 
